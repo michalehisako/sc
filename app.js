@@ -4,12 +4,12 @@
 const DEFAULT_CERTIFICATE_DATA = {
   pageTitle: '继续教育网络学习学时证明',
   bannerTitle: '2024年河南省专技人员继续教育公需课培训班网络学习学时证明',
-  certNo: 'GH41240883182',
-  name: '王信运',
+  certNo: 'GH41240883166',
+  name: '张国坤',
   requiredHours: 30,
   electiveHours: 0,
-  phone: '13607669614',
-  idCard: '411421199306135621',
+  phone: '15038196630',
+  idCard: '411381198806011217',
   organization: '郑州大学第一附属医院郑东院区',
   courses: [
     {
