@@ -1,0 +1,211 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.65);
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-variant: tabular-nums;
+  line-height: 1.5;
+  background-color: #fff;
+  font-feature-settings: "tnum";
+}
+
+dd,
+dl,
+dt,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+p,
+span,
+ul {
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+  list-style: none;
+}
+
+/* 滚动条样式 */
+.beauty-scroll {
+  scrollbar-color: #d3d3d3 #fff;
+  scrollbar-width: thin;
+  -ms-overflow-style: none;
+  position: relative;
+}
+
+.beauty-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.beauty-scroll::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: #d3d3d3;
+}
+
+/* 通用工具类（对齐 app.css） */
+.pl20 {
+  padding-left: 20px;
+}
+
+.pr20 {
+  padding-right: 20px;
+}
+
+.pt10 {
+  padding-top: 10px;
+}
+
+.mt8 {
+  margin-top: 8px;
+}
+
+.mt15 {
+  margin-top: 15px;
+}
+
+.mb20 {
+  margin-bottom: 20px;
+}
+
+.mr5 {
+  margin-right: 5px;
+}
+
+.ml10 {
+  margin-left: 10px;
+}
+
+.ml20 {
+  margin-left: 20px;
+}
+
+.f12 {
+  font-size: 12px !important;
+}
+
+.f16 {
+  font-size: 16px !important;
+}
+
+.font-w7 {
+  font-weight: 700;
+}
+
+.text-right {
+  text-align: right !important;
+}
+
+.text-f999 {
+  color: #999 !important;
+}
+
+/* 二维码学时证明页面样式（对齐 chunk.css data-v-b93945a2 .qrCodeTypeForm2） */
+.qrCodeTypeForm2 {
+  background-image: url("./bg.jpg");
+  background-size: 100%;
+  min-height: 100vh;
+}
+
+.qrCodeTypeForm2 .title {
+  background-color: #d4aa75;
+  color: #fdfcfa;
+  padding: 20px 20px 10px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.qrCodeTypeForm2 .stylelist-box {
+  counter-reset: list;
+}
+
+.qrCodeTypeForm2 .stylelist-box .stylelist {
+  border-radius: 10px;
+  box-shadow: 0 0 3px #e7d5af;
+  padding: 10px 10px 10px 44px;
+  margin-top: 10px;
+  line-height: 22px;
+  position: relative;
+}
+
+.qrCodeTypeForm2 .stylelist-box .stylelist::before {
+  counter-increment: list;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(0deg, #d4aa75, #8a5e2d);
+  position: absolute;
+  color: white;
+  text-align: center;
+  content: counter(list);
+  top: calc(50% - 11px);
+  left: 11px;
+}
+
+.qrCodeTypeForm2 .bx,
+.qrCodeTypeForm2 .nr[data-title="0"] {
+  font-size: 10px !important;
+  background-color: #522d1e;
+  color: white;
+  display: inline-block;
+  line-height: normal;
+  border-radius: 3px;
+  padding: 0 4px;
+  margin-right: 5px;
+}
+
+.qrCodeTypeForm2 .nr[data-title="1"],
+.qrCodeTypeForm2 .xx {
+  font-size: 10px !important;
+  background-color: #eba752;
+  color: white;
+  display: inline-block;
+  line-height: normal;
+  border-radius: 3px;
+  padding: 0 4px;
+}
+
+@media print {
+  body {
+    background-color: #ffffff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #popContainer {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .qrCodeTypeForm2 {
+    min-height: auto;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .qrCodeTypeForm2 .title,
+  .qrCodeTypeForm2 .bx,
+  .qrCodeTypeForm2 .xx,
+  .qrCodeTypeForm2 .nr,
+  .qrCodeTypeForm2 .stylelist,
+  .qrCodeTypeForm2 .stylelist::before {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

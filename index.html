@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="beauty-scroll">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>继续教育网络学习学时证明</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div id="popContainer" class="beauty-scroll" style="height: 100vh; overflow-y: scroll">
+    <div id="app">
+      <div>
+        <div class="qrCodeTypeForm2">
+          <div class="title">
+            <span id="cert-title"></span>
+            <div class="text-right f12">证书编号：<span id="cert-no-value"></span></div>
+          </div>
+          <div class="pl20 pr20 pt10">
+            <div class="mt8">姓 名：<span id="field-name"></span></div>
+            <div class="mt8">完成学时：<span class="bx mr5">必修</span><span id="field-required-hours"></span><span class="xx mr5 ml10">选修</span><span id="field-elective-hours"></span> </div>
+            <div class="mt8">联系方式：<span id="field-phone"></span></div>
+            <div class="mt8">身份证号：<span id="field-idcard"></span></div>
+            <div class="mt8">工作单位：<span id="field-org"></span></div>
+            <div class="mt15 f16 font-w7" style="color: #8a5e2d">学习内容</div>
+            <div id="course-list" class="stylelist-box mb20"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

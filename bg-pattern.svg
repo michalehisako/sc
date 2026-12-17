@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1200" viewBox="0 0 750 1200">
+  <defs>
+    <filter id="vein-soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.4" />
+    </filter>
+
+    <!-- 叶瓣 1：左上向右上伸展 -->
+    <clipPath id="frond-top-left">
+      <path d="M -40 -30 L 470 -30 C 420 150, 290 310, -40 430 Z" />
+    </clipPath>
+
+    <!-- 叶瓣 2：右上向左下与右下交汇 -->
+    <clipPath id="frond-top-right">
+      <path d="M 380 -30 L 790 -30 L 790 520 C 570 430, 410 240, 380 -30 Z" />
+    </clipPath>
+
+    <!-- 叶瓣 3：中左侧竖向柔弧叶瓣 -->
+    <clipPath id="frond-mid-left">
+      <path d="M -40 310 C 190 250, 370 320, 430 560 C 310 720, 130 790, -40 770 Z" />
+    </clipPath>
+
+    <!-- 叶瓣 4：中部偏下主叶瓣（带贯穿左右的弧形中脉与向右下展开的侧脉） -->
+    <clipPath id="frond-mid-main">
+      <path d="M -40 620 C 180 510, 520 500, 790 610 L 790 1040 C 500 1090, 210 1030, -40 930 Z" />
+    </clipPath>
+
+    <!-- 叶瓣 5：底部左侧叶瓣 -->
+    <clipPath id="frond-bottom-left">
+      <path d="M -40 860 C 190 890, 360 1010, 440 1230 L -40 1230 Z" />
+    </clipPath>
+
+    <!-- 叶瓣 6：底部右侧叶瓣 -->
+    <clipPath id="frond-bottom-right">
+      <path d="M 340 1230 C 410 1010, 570 890, 790 860 L 790 1230 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- 浅白基底 -->
+  <rect width="750" height="1200" fill="#ffffff" />
+
+  <!-- 第 1 层：左上叶瓣 -->
+  <g clip-path="url(#frond-top-left)" filter="url(#vein-soft)">
+    <rect x="-50" y="-40" width="560" height="500" fill="#fffefb" opacity="0.72" />
+    <g fill="none" stroke="#f5efe5" stroke-width="7.5" stroke-linecap="round" opacity="0.85">
+      <path d="M -60 40 C 80 15, 210 -15, 360 -60" />
+      <path d="M -60 85 C 95 55, 235 15, 400 -45" />
+      <path d="M -60 130 C 110 95, 260 45, 440 -30" />
+      <path d="M -60 175 C 125 135, 285 75, 470 -10" />
+      <path d="M -60 220 C 140 175, 305 110, 490 20" />
+      <path d="M -60 265 C 150 215, 315 150, 490 60" />
+      <path d="M -60 310 C 155 260, 315 195, 480 110" />
+      <path d="M -60 355 C 150 305, 300 245, 455 165" />
+      <path d="M -60 400 C 135 350, 275 295, 420 225" />
+      <path d="M -60 445 C 115 395, 240 345, 370 285" />
+    </g>
+    <path d="M -40 420 C 160 320, 340 180, 465 -30" fill="none" stroke="#f1e9dc" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- 第 2 层：右上叶瓣 -->
+  <g clip-path="url(#frond-top-right)" filter="url(#vein-soft)">
+    <rect x="370" y="-40" width="440" height="580" fill="#fffefb" opacity="0.72" />
+    <g fill="none" stroke="#f4ede2" stroke-width="7.5" stroke-linecap="round" opacity="0.85">
+      <path d="M 410 -50 C 440 70, 520 180, 790 260" />
+      <path d="M 455 -50 C 485 60, 560 160, 790 220" />
+      <path d="M 500 -50 C 530 45, 600 135, 790 180" />
+      <path d="M 545 -50 C 575 30, 640 105, 790 140" />
+      <path d="M 590 -50 C 620 15, 680 75, 790 100" />
+      <path d="M 390 -10 C 430 115, 515 230, 790 305" />
+      <path d="M 380 40 C 430 165, 520 280, 790 350" />
+      <path d="M 380 95 C 435 215, 530 330, 790 395" />
+      <path d="M 390 155 C 450 265, 545 375, 790 440" />
+      <path d="M 415 220 C 480 320, 575 420, 790 485" />
+      <path d="M 455 290 C 525 375, 615 460, 790 525" />
+    </g>
+    <path d="M 382 -25 C 435 210, 565 405, 790 515" fill="none" stroke="#f1e9dc" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- 第 3 层：中左侧叶瓣 -->
+  <g clip-path="url(#frond-mid-left)" filter="url(#vein-soft)">
+    <rect x="-50" y="240" width="500" height="560" fill="#fffefb" opacity="0.72" />
+    <g fill="none" stroke="#f6f0e6" stroke-width="7" stroke-linecap="round" opacity="0.85">
+      <path d="M -50 360 C 60 320, 175 335, 290 410" />
+      <path d="M -50 400 C 65 360, 190 380, 325 465" />
+      <path d="M -50 440 C 70 405, 205 425, 360 520" />
+      <path d="M -50 480 C 75 450, 215 475, 395 575" />
+      <path d="M -50 520 C 80 495, 220 525, 420 625" />
+      <path d="M -50 560 C 80 540, 215 575, 405 675" />
+      <path d="M -50 600 C 75 585, 205 620, 375 720" />
+      <path d="M -50 640 C 70 630, 185 665, 335 760" />
+      <path d="M -50 680 C 60 675, 160 705, 285 790" />
+      <path d="M -50 720 C 45 720, 130 745, 220 800" />
+    </g>
+    <path d="M -35 315 C 190 255, 365 330, 425 560" fill="none" stroke="#f1e9dc" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- 第 4 层：中部偏下主叶瓣（核心拱形中脉与柔弧侧脉） -->
+  <g clip-path="url(#frond-mid-main)" filter="url(#vein-soft)">
+    <rect x="-50" y="490" width="850" height="610" fill="#fffefb" opacity="0.72" />
+    <!-- 中脉上方平行侧脉 -->
+    <g fill="none" stroke="#f5efe5" stroke-width="7.5" stroke-linecap="round" opacity="0.85">
+      <path d="M -50 660 C 180 560, 480 545, 790 645" />
+      <path d="M -50 700 C 180 605, 480 590, 790 685" />
+      <path d="M -50 740 C 180 650, 480 635, 790 725" />
+      <path d="M -50 780 C 180 695, 480 680, 790 765" />
+    </g>
+    <!-- 中脉下方扇形展开侧脉 -->
+    <g fill="none" stroke="#f4ede2" stroke-width="8" stroke-linecap="round" opacity="0.85">
+      <path d="M -50 820 C 185 740, 480 735, 790 815" />
+      <path d="M -50 858 C 190 785, 480 785, 790 865" />
+      <path d="M -50 896 C 195 832, 480 835, 790 915" />
+      <path d="M -50 934 C 200 880, 480 885, 790 965" />
+      <path d="M -50 972 C 205 930, 480 935, 790 1015" />
+      <path d="M 40 1010 C 260 975, 500 985, 790 1060" />
+      <path d="M 160 1050 C 340 1025, 540 1035, 790 1095" />
+    </g>
+    <!-- 横贯左右的拱形主叶脉 -->
+    <path d="M -40 760 C 200 660, 500 655, 790 765" fill="none" stroke="#f1e9dc" stroke-width="8.5" stroke-linecap="round" />
+  </g>
+
+  <!-- 第 5 层：底部左侧叶瓣 -->
+  <g clip-path="url(#frond-bottom-left)" filter="url(#vein-soft)">
+    <rect x="-50" y="850" width="510" height="390" fill="#fffefb" opacity="0.72" />
+    <g fill="none" stroke="#f5efe5" stroke-width="7.5" stroke-linecap="round" opacity="0.85">
+      <path d="M -50 910 C 120 945, 270 1035, 385 1230" />
+      <path d="M -50 950 C 110 985, 245 1070, 345 1230" />
+      <path d="M -50 990 C 95 1025, 215 1105, 305 1230" />
+      <path d="M -50 1030 C 80 1065, 185 1140, 265 1230" />
+      <path d="M -50 1070 C 65 1105, 155 1170, 225 1230" />
+      <path d="M -50 1110 C 50 1145, 120 1195, 180 1230" />
+      <path d="M -50 1150 C 30 1180, 85 1210, 130 1230" />
+    </g>
+    <path d="M -40 865 C 185 895, 355 1015, 435 1230" fill="none" stroke="#f1e9dc" stroke-width="8" stroke-linecap="round" />
+  </g>
+
+  <!-- 第 6 层：底部右侧叶瓣 -->
+  <g clip-path="url(#frond-bottom-right)" filter="url(#vein-soft)">
+    <rect x="330" y="850" width="470" height="390" fill="#fffefb" opacity="0.72" />
+    <g fill="none" stroke="#f6f0e6" stroke-width="7.5" stroke-linecap="round" opacity="0.85">
+      <path d="M 390 1230 C 455 1045, 590 945, 790 910" />
+      <path d="M 435 1230 C 495 1070, 615 980, 790 950" />
+      <path d="M 480 1230 C 535 1095, 640 1015, 790 990" />
+      <path d="M 525 1230 C 575 1125, 665 1055, 790 1030" />
+      <path d="M 570 1230 C 615 1150, 690 1095, 790 1075" />
+      <path d="M 615 1230 C 655 1175, 715 1135, 790 1120" />
+      <path d="M 665 1230 C 700 1195, 740 1170, 790 1165" />
+    </g>
+    <path d="M 345 1230 C 415 1015, 575 895, 790 865" fill="none" stroke="#f1e9dc" stroke-width="8" stroke-linecap="round" />
+  </g>
+</svg>
