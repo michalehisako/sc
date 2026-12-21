@@ -2,7 +2,7 @@
  * 默认学时证明展示数据
  */
 const DEFAULT_CERTIFICATE_DATA = {
-  pageTitle: '继续教育网络学习学时证明',
+  pageTitle: '河南专技在线',
   bannerTitle: '2024年河南省专技人员继续教育公需课培训班网络学习学时证明',
   certNo: 'GH41240883166',
   name: '张国坤',
